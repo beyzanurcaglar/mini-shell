@@ -35,8 +35,8 @@ Example `log.txt`:
 You need a C compiler and `make` on Linux or macOS.
 
 ```bash
-git clone https://github.com/beyzanurcaglar/Mini-Shell.git
-cd Mini-Shell
+git clone https://github.com/beyzanurcaglar/mini-shell.git
+cd mini-shell
 make
 ./shell
 ```
